@@ -80,11 +80,17 @@ img {
     background: transparent;
 }
 
-.navbar.scrolled {
+.navbar.scrolled,
+body:not(.has-hero) .navbar {
     background: rgba(10, 14, 26, 0.95);
     backdrop-filter: blur(20px);
     padding: 10px 0;
     box-shadow: 0 4px 30px rgba(0,0,0,0.3);
+}
+
+.nav-links a.active {
+    color: var(--white);
+    background: rgba(0, 102, 255, 0.3);
 }
 
 .nav-container {
@@ -167,6 +173,45 @@ img {
     background: var(--white);
     border-radius: 2px;
     transition: var(--transition);
+}
+
+/* ========================================
+   Page Header (for subpages)
+   ======================================== */
+
+.page-header {
+    background: var(--gradient-2);
+    padding: 140px 0 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.page-header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 30% 50%, rgba(0, 102, 255, 0.15) 0%, transparent 60%),
+                radial-gradient(ellipse at 70% 30%, rgba(0, 180, 216, 0.1) 0%, transparent 50%);
+}
+
+.page-header .container {
+    position: relative;
+    z-index: 1;
+}
+
+.page-header h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 900;
+    color: var(--white);
+    margin-top: 12px;
+}
+
+.page-sub {
+    color: var(--gray-3);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 16px auto 0;
 }
 
 /* ========================================
@@ -402,6 +447,15 @@ img {
 }
 
 /* ========================================
+   Section CTA link
+   ======================================== */
+
+.section-cta {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* ========================================
    Cards / Oferta
    ======================================== */
 
@@ -427,6 +481,24 @@ img {
     transform: translateY(-8px);
     box-shadow: var(--shadow-xl);
     border-color: var(--primary-light);
+}
+
+.card-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.card-link:hover {
+    color: inherit;
+}
+
+.card-arrow {
+    display: inline-block;
+    margin-top: 16px;
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 0.95rem;
 }
 
 .card-icon {
@@ -1101,6 +1173,307 @@ img {
 
     .btn {
         justify-content: center;
+    }
+}
+
+/* ========================================
+   Oferta Detail (oferta.html)
+   ======================================== */
+
+.oferta-detail {
+    padding-top: 60px;
+}
+
+.oferta-item {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 32px;
+    padding: 48px;
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    margin-bottom: 32px;
+    border: 1px solid var(--gray-4);
+    transition: var(--transition);
+}
+
+.oferta-item:hover {
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-light);
+}
+
+.oferta-item:last-child {
+    margin-bottom: 0;
+}
+
+.oferta-highlight {
+    border: 2px solid var(--primary);
+    background: linear-gradient(135deg, rgba(0, 102, 255, 0.03) 0%, rgba(0, 180, 216, 0.03) 100%);
+}
+
+.highlight-badge {
+    display: inline-block;
+    background: #dc2626;
+    color: var(--white);
+    padding: 4px 14px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 0.05em;
+}
+
+.oferta-icon-wrap {
+    font-size: 3.5rem;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary-light);
+    border-radius: var(--radius-lg);
+    flex-shrink: 0;
+}
+
+.oferta-content h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.oferta-content > p {
+    color: var(--gray-2);
+    font-size: 1.05rem;
+    margin-bottom: 24px;
+    line-height: 1.7;
+}
+
+.oferta-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.oferta-feature strong {
+    display: block;
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+}
+
+.oferta-feature p {
+    color: var(--gray-2);
+    font-size: 0.9rem;
+}
+
+/* ========================================
+   Stats Bar (opinie.html)
+   ======================================== */
+
+.stats-bar {
+    padding: 40px 0;
+    background: var(--white);
+}
+
+.stats-row {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    flex-wrap: wrap;
+}
+
+.stat-box {
+    text-align: center;
+}
+
+.stat-big {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 900;
+    background: var(--gradient-1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.stat-box .stars {
+    margin: 4px 0;
+}
+
+.stat-desc {
+    color: var(--gray-2);
+    font-size: 0.9rem;
+}
+
+/* ========================================
+   Opinie Full (opinie.html)
+   ======================================== */
+
+.opinie-full {
+    background: var(--gray-5);
+}
+
+/* ========================================
+   Contact Page (kontakt.html)
+   ======================================== */
+
+.contact-page {
+    padding-top: 60px;
+}
+
+.contact-page .contact-info h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 24px;
+}
+
+.contact-page .contact-form h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.form-desc {
+    color: var(--gray-2);
+    margin-bottom: 24px;
+}
+
+.contact-cta-box {
+    margin-top: 32px;
+    background: linear-gradient(135deg, rgba(220, 38, 38, 0.1) 0%, rgba(220, 38, 38, 0.05) 100%);
+    border: 2px solid rgba(220, 38, 38, 0.2);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+    text-align: center;
+}
+
+.contact-cta-box h3 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.contact-cta-box p {
+    color: var(--gray-2);
+    margin-bottom: 16px;
+}
+
+.form-group select {
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid var(--gray-4);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: var(--transition);
+    background: var(--white);
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%236b7280' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+}
+
+.form-group select:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(0, 102, 255, 0.1);
+}
+
+/* ========================================
+   Map Section
+   ======================================== */
+
+.map-section {
+    padding-top: 0;
+}
+
+.map-placeholder {
+    background: var(--gradient-2);
+    border-radius: var(--radius-lg);
+    padding: 60px 40px;
+    text-align: center;
+    color: var(--white);
+}
+
+.map-placeholder span {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.map-placeholder h3 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+}
+
+.map-placeholder p {
+    color: var(--gray-3);
+}
+
+/* ========================================
+   Gallery Page
+   ======================================== */
+
+.gallery-page {
+    padding-top: 60px;
+}
+
+/* ========================================
+   Quick Oferta (index preview)
+   ======================================== */
+
+.quick-oferta {
+    background: var(--gray-5);
+}
+
+.cards-grid-small {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+/* ========================================
+   Why Us Compact
+   ======================================== */
+
+.why-us-compact {
+    background: var(--white);
+}
+
+/* ========================================
+   Opinie Preview (index)
+   ======================================== */
+
+.opinie-preview {
+    background: var(--gray-5);
+}
+
+.testimonials-grid-small {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+/* ========================================
+   Responsive — extra
+   ======================================== */
+
+@media (max-width: 768px) {
+    .oferta-item {
+        grid-template-columns: 1fr;
+        padding: 32px 24px;
+        text-align: center;
+    }
+
+    .oferta-icon-wrap {
+        margin: 0 auto;
+    }
+
+    .oferta-features {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-row {
+        gap: 24px;
+    }
+
+    .stat-big {
+        font-size: 2rem;
     }
 }
 

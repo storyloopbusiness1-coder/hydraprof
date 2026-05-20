@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt — HydraProf | Zadzwoń lub napisz</title>
+    <meta name="description" content="Skontaktuj się z HydraProf. Telefon: +48 123 456 789. Email: kontakt@hydraprof.pl. Pogotowie hydrauliczne 24/7.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🔧</span>
+                <span class="logo-text">Hydra<span class="accent">Prof</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Start</a></li>
+                <li><a href="oferta.html">Oferta</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="opinie.html">Opinie</a></li>
+                <li><a href="kontakt.html" class="active">Kontakt</a></li>
+            </ul>
+            <a href="tel:+48123456789" class="nav-cta">
+                <span>📞</span> Zadzwoń
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <span class="section-tag" data-animate="fade-down">Kontakt</span>
+            <h1 data-animate="fade-up" data-delay="100">Skontaktuj się <span class="accent-text">z nami</span></h1>
+            <p class="page-sub" data-animate="fade-up" data-delay="200">Jesteśmy do Twojej dyspozycji. Odpowiadamy szybko — zwykle w ciągu godziny.</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-page">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info" data-animate="fade-right">
+                    <h2>Dane kontaktowe</h2>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <strong>Telefon</strong>
+                            <a href="tel:+48123456789">+48 123 456 789</a>
+                            <small>Pon–Pt: 7:00–20:00 | Sob: 8:00–14:00</small>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <div>
+                            <strong>Pogotowie 24/7</strong>
+                            <a href="tel:+48123456789">+48 123 456 789</a>
+                            <small>Awaria? Dzwoń o każdej porze!</small>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">✉️</span>
+                        <div>
+                            <strong>Email</strong>
+                            <a href="mailto:kontakt@hydraprof.pl">kontakt@hydraprof.pl</a>
+                            <small>Odpowiadamy w ciągu 24h</small>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <strong>Zasięg</strong>
+                            <p>Warszawa i oklice (do 30 km)</p>
+                            <small>Działamy na terenie całego miasta</small>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🕐</span>
+                        <div>
+                            <strong>Czas reakcji</strong>
+                            <p>Standardowo: do 2h</p>
+                            <small>Awaria: do 1h (w godzinach 7–20)</small>
+                        </div>
+                    </div>
+
+                    <div class="contact-cta-box">
+                        <h3>🚨 Awaria?</h3>
+                        <p>Zadzwoń teraz — pomożemy!</p>
+                        <a href="tel:+48123456789" class="btn btn-primary">📞 +48 123 456 789</a>
+                    </div>
+                </div>
+                <div class="contact-form" data-animate="fade-left">
+                    <h2>Wyślij zapytanie</h2>
+                    <p class="form-desc">Opisz swój problem lub zapytanie — odezwiemy się w ciągu 24 godzin z wyceną.</p>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Imię i nazwisko *</label>
+                            <input type="text" id="name" name="name" placeholder="Jan Kowalski" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefon *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+48 123 456 789" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email (opcjonalnie)</label>
+                            <input type="email" id="email" name="email" placeholder="jan@email.pl">
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Interesująca usługa</label>
+                            <select id="service" name="service">
+                                <option value="">— Wybierz —</option>
+                                <option value="lazienka">Instalacje łazienkowe</option>
+                                <option value="ogrzewanie">Instalacje cieplne</option>
+                                <option value="pogotowie">Pogotowie hydrauliczne</option>
+                                <option value="budowlane">Instalacje budowlane</option>
+                                <option value="serwis">Serwis i przeglądy</option>
+                                <option value="kanalizacja">Czyszczenie kanalizacji</option>
+                                <option value="inne">Inne</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Opisz problem / zapytanie *</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Np. Mam przeciek w łazience, potrzebuję wymiany baterii..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Wyślij zapytanie →</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map placeholder -->
+    <section class="section map-section">
+        <div class="container">
+            <div class="map-placeholder" data-animate="fade-up">
+                <span>📍</span>
+                <h3>Warszawa i oklice</h3>
+                <p>Działamy na terenie całej Warszawy i okolic (do 30 km).<br>Bezpłatny dojazd w promieniu 15 km od centrum.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">🔧</span>
+                        <span class="logo-text">Hydra<span class="accent">Prof</span></span>
+                    </a>
+                    <p>Profesjonalna hydraulika w Warszawie i okolicach. Instalacje, awarie, remonty — zaufaj specjalistom.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Nawigacja</h4>
+                    <ul>
+                        <li><a href="index.html">Start</a></li>
+                        <li><a href="oferta.html">Oferta</a></li>
+                        <li><a href="galeria.html">Galeria</a></li>
+                        <li><a href="opinie.html">Opinie</a></li>
+                        <li><a href="kontakt.html">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Usługi</h4>
+                    <ul>
+                        <li><a href="oferta.html#lazienka">Instalacje łazienkowe</a></li>
+                        <li><a href="oferta.html#ogrzewanie">Ogrzewanie podłogowe</a></li>
+                        <li><a href="oferta.html#pogotowie">Pogotowie 24/7</a></li>
+                        <li><a href="oferta.html#kanalizacja">Czyszczenie kanalizacji</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Kontakt</h4>
+                    <p>📞 <a href="tel:+48123456789">+48 123 456 789</a></p>
+                    <p>✉️ <a href="mailto:kontakt@hydraprof.pl">kontakt@hydraprof.pl</a></p>
+                    <p>📍 Warszawa i oklice</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HydraProf. Wszelkie prawa zastrzeżone.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

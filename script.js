@@ -97,6 +97,15 @@ if (heroStats) {
     counterObserver.observe(heroStats);
 }
 
+// Active nav link based on current page
+const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+navLinks.querySelectorAll('a').forEach(link => {
+    const href = link.getAttribute('href');
+    if (href === currentPage) {
+        link.classList.add('active');
+    }
+});
+
 // Form submission
 const contactForm = document.getElementById('contactForm');
 if (contactForm) {
