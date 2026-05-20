@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HydraProf — Profesjonalna Hydraulika</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🔧</span>
+                <span class="logo-text">Hydra<span class="accent">Prof</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Start</a></li>
+                <li><a href="#oferta">Oferta</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#opinie">Opinie</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+            <a href="tel:+48123456789" class="nav-cta">
+                <span>📞</span> Zadzwoń
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-pattern"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge" data-animate="fade-down">⚡ Dostępny 24/7 — Pogotowie hydrauliczne</div>
+            <h1 data-animate="fade-up" data-delay="100">
+                Profesjonalna hydraulika<br>
+                <span class="accent-text">której możesz zaufać</span>
+            </h1>
+            <p class="hero-sub" data-animate="fade-up" data-delay="200">
+                Instalacje, awarie, remonty — zajmiemy się wszystkim. 
+                Szybko, czysto i z gwarancją. Działamy w całej Warszawie i okolicach.
+            </p>
+            <div class="hero-buttons" data-animate="fade-up" data-delay="300">
+                <a href="#oferta" class="btn btn-primary">Zobacz ofertę</a>
+                <a href="tel:+48123456789" class="btn btn-secondary">📞 Zadzwoń teraz</a>
+            </div>
+            <div class="hero-stats" data-animate="fade-up" data-delay="400">
+                <div class="stat">
+                    <span class="stat-number" data-count="1500">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Zrealizowanych zleceń</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="12">0</span>
+                    <span class="stat-label">Lat doświadczenia</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="98">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">Zadowolonych klientów</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#oferta">↓ Przewiń w dół</a>
+        </div>
+    </section>
+
+    <!-- Oferta -->
+    <section class="section oferta" id="oferta">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Nasza oferta</span>
+                <h2>Co dla Ciebie <span class="accent-text">zrobimy?</span></h2>
+                <p>Oferujemy pełen zakres usług hydraulicznych — od drobnych napraw po kompleksowe instalacje w nowych budynkach.</p>
+            </div>
+            <div class="cards-grid">
+                <div class="card" data-animate="fade-up" data-delay="0">
+                    <div class="card-icon">🚿</div>
+                    <h3>Instalacje łazienkowe</h3>
+                    <p>Kompleksowe montaże instalacji wodno-kanalizacyjnych w łazienkach i kuchniach. Nowoczesne rozwiązania, czysta robota.</p>
+                    <ul class="card-list">
+                        <li>Montaż baterii i systemów prysznicowych</li>
+                        <li>Instalacja umywalek, wanien, toalet</li>
+                        <li>Podłączenie zmywarek i pralek</li>
+                    </ul>
+                </div>
+                <div class="card" data-animate="fade-up" data-delay="100">
+                    <div class="card-icon">🔥</div>
+                    <h3>Instalacje cieplne</h3>
+                    <p>Montaż i serwis systemów ogrzewania — podłogowe, grzejnikowe, pompy ciepła. Twoje ciepło to nasza specjalność.</p>
+                    <ul class="card-list">
+                        <li>Ogrzewanie podłogowe</li>
+                        <li>Montaż grzejników i kotłów</li>
+                        <li>Pompy ciepła i rekuperacja</li>
+                    </ul>
+                </div>
+                <div class="card" data-animate="fade-up" data-delay="200">
+                    <div class="card-icon">🆘</div>
+                    <h3>Pogotowie hydrauliczne</h3>
+                    <p>Awaria o 3 w nocy? Dzwonimy i jedziemy. Szybka reakcja 24/7 — bo przecieki nie czekają do poniedziałku.</p>
+                    <ul class="card-list">
+                        <li>Uszczelnianie przecieków</li>
+                        <li>Odgrzewanie rur zamarzniętych</li>
+                        <li>Awaryjne naprawy kanalizacji</li>
+                    </ul>
+                </div>
+                <div class="card" data-animate="fade-up" data-delay="0">
+                    <div class="card-icon">🏗️</div>
+                    <h3>Instalacje budowlane</h3>
+                    <p>Kompletne instalacje wod-kan w nowych domach i mieszkaniach. Projekt, materiały, montaż — wszystko z gwarancją.</p>
+                    <ul class="card-list">
+                        <li>Instalacje zimnej i ciepłej wody</li>
+                        <li>Kanalizacja wewnętrzna</li>
+                        <li>Studnie głębinowe</li>
+                    </ul>
+                </div>
+                <div class="card" data-animate="fade-up" data-delay="100">
+                    <div class="card-icon">🔩</div>
+                    <h3>Serwis i przeglądy</h3>
+                    <p>Regularne przeglądy instalacji zapobiegają kosztownym awariom. Sprawdzimy, naprawimy i zabezpieczymy Twój system.</p>
+                    <ul class="card-list">
+                        <li>Przeglądy okresowe</li>
+                        <li>Czyszczenie i przepłukiwanie rur</li>
+                        <li>Wymiana uszczelek i zaworów</li>
+                    </ul>
+                </div>
+                <div class="card" data-animate="fade-up" data-delay="200">
+                    <div class="card-icon">💧</div>
+                    <h3>Czyszczenie kanalizacji</h3>
+                    <p>Profesjonalne czyszczenie i prasowanie rur kanalizacyjnych. Nowoczesne metody bez konieczności kopania.</p>
+                    <ul class="card-list">
+                        <li>Prasowanie hydrodynamiczne</li>
+                        <li>Kamerowa diagnostyka rur</li>
+                        <li>Usuwanie zatorów</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dlaczego my -->
+    <section class="section why-us">
+        <div class="container">
+            <div class="why-us-grid">
+                <div class="why-us-content" data-animate="fade-right">
+                    <span class="section-tag">Dlaczego my?</span>
+                    <h2>12 lat <span class="accent-text">doświadczenia</span> mówi za nas</h2>
+                    <p>Jesteśmy zespołem certyfikowanych hydraulików, którzy kochają swoją robotę. Każde zlecenie traktujemy tak, jakby było nasze własne mieszkanie.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <span class="feature-icon">✅</span>
+                            <div>
+                                <strong>Gwarancja na każdą robotę</strong>
+                                <p>Dajemy pisemną gwarancję na wszystkie wykonane usługi i użyte materiały.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">⏰</span>
+                            <div>
+                                <strong>Punktualność</strong>
+                                <p>Umówiliśmy się na 9:00? Będziemy o 9:00. Bez czekania i przesunięć.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">💰</span>
+                            <div>
+                                <strong>Ustalona cena</strong>
+                                <p>Podajemy kosztorys przed rozpoczęciem. Zero ukrytych kosztów i niespodzianek.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🧹</span>
+                            <div>
+                                <strong>Czysta robota</strong>
+                                <p>Po sobie sprzątamy. Po naszej wizycie będzie czystiej niż było przed nią.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="why-us-visual" data-animate="fade-left">
+                    <div class="experience-badge">
+                        <span class="exp-number">12+</span>
+                        <span class="exp-text">lat na rynku</span>
+                    </div>
+                    <div class="why-us-image">
+                        <div class="image-placeholder">
+                            <span>🔧</span>
+                            <p>Profesjonalne narzędzia<br>i sprzęt</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria -->
+    <section class="section galeria" id="galeria">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Galeria</span>
+                <h2>Nasze <span class="accent-text">realizacje</span></h2>
+                <p>Zobacz jakie projekty mieliśmy przyjemność realizować. Każdy z nich wykonany z najwyższą starannością.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-animate="fade-up" data-delay="0">
+                    <div class="gallery-placeholder">
+                        <span>🚿</span>
+                        <p>Nowoczesna łazienka</p>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h4>Łazienka premium</h4>
+                        <p>Kompleksowa instalacja w centrum Warszawy</p>
+                    </div>
+                </div>
+                <div class="gallery-item tall" data-animate="fade-up" data-delay="100">
+                    <div class="gallery-placeholder">
+                        <span>🔥</span>
+                        <p>Ogrzewanie podłogowe</p>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h4>Ogrzewanie podłogowe</h4>
+                        <p>Dom jednorodzinny — 120m²</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-animate="fade-up" data-delay="200">
+                    <div class="gallery-placeholder">
+                        <span>🏗️</span>
+                        <p>Instalacja budowlana</p>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h4>Instalacja w nowym budynku</h4>
+                        <p>Osiedle mieszkaniowe — etap II</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-animate="fade-up" data-delay="0">
+                    <div class="gallery-placeholder">
+                        <span>💧</span>
+                        <p>Przepłukanie rur</p>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h4>Czyszczenie kanalizacji</h4>
+                        <p>Prasowanie hydrodynamiczne</p>
+                    </div>
+                </div>
+                <div class="gallery-item tall" data-animate="fade-up" data-delay="100">
+                    <div class="gallery-placeholder">
+                        <span>🔩</span>
+                        <p>Montaż kotła</p>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h4>Wymiana kota gazowego</h4>
+                        <p>Kondensacyjny kocił 24kW</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-animate="fade-up" data-delay="200">
+                    <div class="gallery-placeholder">
+                        <span>🆘</span>
+                        <p>Awaryjna naprawa</p>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h4>Pogotowie 24/7</h4>
+                        <p>Uszczelnienie pękniętej rury</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Opinie -->
+    <section class="section opinie" id="opinie">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Opinie klientów</span>
+                <h2>Co o nas <span class="accent-text">mówią?</span></h2>
+                <p>Nie musisz nam wierzyć na słowo — posłuchaj naszych klientów.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial" data-animate="fade-up" data-delay="0">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Najlepszy hydraulik jakiego miałem! Przyszedł na czas, zrobił robotę czysto i za tę cenę, co ustaliliśmy. Polecam każdemu."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MK</div>
+                        <div>
+                            <strong>Marek Kowalski</strong>
+                            <span>Mokotów, Warszawa</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial" data-animate="fade-up" data-delay="100">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"W łazience był bałagan po poprzednich hydraulikach. Ci przyszli, naprawili wszystko i zrobili nową instalację. Efekt mega!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AN</div>
+                        <div>
+                            <strong>Anna Nowak</strong>
+                            <span>Wola, Warszawa</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial" data-animate="fade-up" data-delay="200">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Zamontowali ogrzewanie podłogowe w całym domu. Praca perfekcyjna, a cena bardzo konkurencyjna. Na pewno wrócę po kolejne zlecenie."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">PJ</div>
+                        <div>
+                            <strong>Piotr Jankowski</strong>
+                            <span>Piaseczno</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial" data-animate="fade-up" data-delay="0">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"W nocy wyciekła rura. Zadzwoniłem o 2 w nocy, a o 3 już był na miejscu. Profesjonalizm na najwyższym poziomie!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">TW</div>
+                        <div>
+                            <strong>Tomasz Wiśniewski</strong>
+                            <span>Praga, Warszawa</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial" data-animate="fade-up" data-delay="100">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Robili mi kompleksową łazienkę od zera. Od projektu po montaż — wszystko na piątkę. Czysto, estetycznie i z gwarancją."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">EW</div>
+                        <div>
+                            <strong>Ewa Wójcik</strong>
+                            <span>Ursynów, Warszawa</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial" data-animate="fade-up" data-delay="200">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Korzystam regularnie do serwisu w firmie. Zawsze solidnie, tanio i na czas. Polecam współpracę długoterminową!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RH</div>
+                        <div>
+                            <strong>Robert Hoffmann</strong>
+                            <span>Firma budowlana</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-box" data-animate="fade-up">
+                <h2>Masz problem z hydrauliką?</h2>
+                <p>Zadzwoń lub napisz — doradzimy i pomożemy. Pierwsza wycena gratis!</p>
+                <div class="cta-buttons">
+                    <a href="tel:+48123456789" class="btn btn-primary btn-large">📞 Zadzwoń: +48 123 456 789</a>
+                    <a href="mailto:kontakt@hydraprof.pl" class="btn btn-secondary btn-large">✉️ Napisz do nas</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section class="section kontakt" id="kontakt">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Kontakt</span>
+                <h2>Skontaktuj się <span class="accent-text">z nami</span></h2>
+                <p>Jesteśmy do Twojej dyspozycji. Odpowiadamy szybko — zwykle w ciągu godziny.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info" data-animate="fade-right">
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <strong>Telefon</strong>
+                            <a href="tel:+48123456789">+48 123 456 789</a>
+                            <small>Pon–Pt: 7:00–20:00 | Sob: 8:00–14:00</small>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <div>
+                            <strong>Pogotowie 24/7</strong>
+                            <a href="tel:+48123456789">+48 123 456 789</a>
+                            <small>Awaria? Dzwoń o każdej porze!</small>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">✉️</span>
+                        <div>
+                            <strong>Email</strong>
+                            <a href="mailto:kontakt@hydraprof.pl">kontakt@hydraprof.pl</a>
+                            <small>Odpowiadamy w ciągu 24h</small>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <strong>Zasięg</strong>
+                            <p>Warszawa i oklice (do 30 km)</p>
+                            <small>Działamy na terenie całego miasta</small>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🕐</span>
+                        <div>
+                            <strong>Czas reakcji</strong>
+                            <p>Standardowo: do 2h</p>
+                            <small>Awaria: do 1h (w godzinach 7–20)</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form" data-animate="fade-left">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Imię i nazwisko</label>
+                            <input type="text" id="name" name="name" placeholder="Jan Kowalski" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefon</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+48 123 456 789" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email (opcjonalnie)</label>
+                            <input type="email" id="email" name="email" placeholder="jan@email.pl">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Opisz problem / zapytanie</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Np. Mam przeciek w łazience, potrzebuję wymiany baterii..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Wyślij zapytanie →</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🔧</span>
+                        <span class="logo-text">Hydra<span class="accent">Prof</span></span>
+                    </a>
+                    <p>Profesjonalna hydraulika w Warszawie i okolicach. Instalacje, awarie, remonty — zaufaj specjalistom.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Nawigacja</h4>
+                    <ul>
+                        <li><a href="#home">Start</a></li>
+                        <li><a href="#oferta">Oferta</a></li>
+                        <li><a href="#galeria">Galeria</a></li>
+                        <li><a href="#opinie">Opinie</a></li>
+                        <li><a href="#kontakt">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Usługi</h4>
+                    <ul>
+                        <li><a href="#oferta">Instalacje łazienkowe</a></li>
+                        <li><a href="#oferta">Ogrzewanie podłogowe</a></li>
+                        <li><a href="#oferta">Pogotowie 24/7</a></li>
+                        <li><a href="#oferta">Czyszczenie kanalizacji</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Kontakt</h4>
+                    <p>📞 <a href="tel:+48123456789">+48 123 456 789</a></p>
+                    <p>✉️ <a href="mailto:kontakt@hydraprof.pl">kontakt@hydraprof.pl</a></p>
+                    <p>📍 Warszawa i oklice</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HydraProf. Wszelkie prawa zastrzeżone.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
